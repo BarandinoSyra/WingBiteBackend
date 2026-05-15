@@ -52,6 +52,7 @@
     <Compile Include="Add Product.Designer.cs">
       <DependentUpon>Add Product.cs</DependentUpon>
     </Compile>
+    <Compile Include="DataStorage.cs" />
     <Compile Include="Delete Product.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -88,6 +89,12 @@
     <Compile Include="Logout.Designer.cs">
       <DependentUpon>Logout.cs</DependentUpon>
     </Compile>
+    <Compile Include="LowStockReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LowStockReport.Designer.cs">
+      <DependentUpon>LowStockReport.cs</DependentUpon>
+    </Compile>
     <Compile Include="Main Page.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -118,6 +125,7 @@
     <Compile Include="Payment Form.Designer.cs">
       <DependentUpon>Payment Form.cs</DependentUpon>
     </Compile>
+    <Compile Include="Products.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Report Detail.cs">
@@ -150,6 +158,18 @@
     <Compile Include="Transaction Record.Designer.cs">
       <DependentUpon>Transaction Record.cs</DependentUpon>
     </Compile>
+    <Compile Include="UpdateProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateProduct.Designer.cs">
+      <DependentUpon>UpdateProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateProductDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateProductDetails.Designer.cs">
+      <DependentUpon>UpdateProductDetails.cs</DependentUpon>
+    </Compile>
     <Compile Include="User Management.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -177,6 +197,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Logout.resx">
       <DependentUpon>Logout.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LowStockReport.resx">
+      <DependentUpon>LowStockReport.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Main Page.resx">
       <DependentUpon>Main Page.cs</DependentUpon>
@@ -217,6 +240,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Transaction Record.resx">
       <DependentUpon>Transaction Record.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateProduct.resx">
+      <DependentUpon>UpdateProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateProductDetails.resx">
+      <DependentUpon>UpdateProductDetails.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="User Management.resx">
       <DependentUpon>User Management.cs</DependentUpon>

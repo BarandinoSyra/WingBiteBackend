@@ -23,5 +23,26 @@ namespace WingBite
             main.Show();
             this.Hide();
         }
+
+        private void btnAddProduct_Click(object sender, EventArgs e)
+        {
+            Add_Product add = new Add_Product();
+            add.Show();
+            this.Hide();
+        }
+
+        private void btnUpdateProduct_Click(object sender, EventArgs e)
+        {
+            UpdateProduct update = new UpdateProduct();
+            update.Show();
+            this.Hide();
+        }
+
+        private void btnDeleteProduct_Click(object sender, EventArgs e)
+        {
+            Delete_Product delete = new Delete_Product();
+            delete.Show();
+            this.Hide();
+        }
     }
 }

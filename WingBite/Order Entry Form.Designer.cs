@@ -36,7 +36,6 @@
             this.rbWings = new System.Windows.Forms.RadioButton();
             this.rbRicePlatter = new System.Windows.Forms.RadioButton();
             this.rbDrinks = new System.Windows.Forms.RadioButton();
-            this.lblOrderNumResult = new System.Windows.Forms.Label();
             this.btnBack = new System.Windows.Forms.Button();
             this.btnCheckout = new System.Windows.Forms.Button();
             this.btnRemoveItem = new System.Windows.Forms.Button();
@@ -44,16 +43,23 @@
             this.lblMenuItems = new System.Windows.Forms.Label();
             this.lblCurrentOrder = new System.Windows.Forms.Label();
             this.dgvMenuItems = new System.Windows.Forms.DataGridView();
+            this.colID = new System.Windows.Forms.DataGridViewButtonColumn();
+            this.colName = new System.Windows.Forms.DataGridViewButtonColumn();
+            this.colPrice = new System.Windows.Forms.DataGridViewButtonColumn();
             this.dgvCurrentOrder = new System.Windows.Forms.DataGridView();
             this.btnAddToOrder = new System.Windows.Forms.Button();
             this.lblQuantity = new System.Windows.Forms.Label();
-            this.nudQuantity = new System.Windows.Forms.NumericUpDown();
             this.lblSubtotal = new System.Windows.Forms.Label();
             this.lblSubtotalResult = new System.Windows.Forms.Label();
             this.picboxSalesOrderForm = new System.Windows.Forms.PictureBox();
+            this.txtQuantity = new System.Windows.Forms.TextBox();
+            this.dataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dataGridViewTextBoxColumn2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colQuantity = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colTotal = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.txtOrderNumber = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvMenuItems)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvCurrentOrder)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudQuantity)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picboxSalesOrderForm)).BeginInit();
             this.SuspendLayout();
             // 
@@ -111,13 +117,14 @@
             // 
             this.rbWings.AutoSize = true;
             this.rbWings.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rbWings.Location = new System.Drawing.Point(283, 151);
+            this.rbWings.Location = new System.Drawing.Point(283, 149);
             this.rbWings.Name = "rbWings";
             this.rbWings.Size = new System.Drawing.Size(69, 23);
             this.rbWings.TabIndex = 15;
             this.rbWings.TabStop = true;
             this.rbWings.Text = "Wings";
             this.rbWings.UseVisualStyleBackColor = true;
+            this.rbWings.CheckedChanged += new System.EventHandler(this.rbWings_CheckedChanged);
             // 
             // rbRicePlatter
             // 
@@ -130,6 +137,7 @@
             this.rbRicePlatter.TabStop = true;
             this.rbRicePlatter.Text = "Rice Platter";
             this.rbRicePlatter.UseVisualStyleBackColor = true;
+            this.rbRicePlatter.CheckedChanged += new System.EventHandler(this.rbRicePlatter_CheckedChanged);
             // 
             // rbDrinks
             // 
@@ -142,16 +150,7 @@
             this.rbDrinks.TabStop = true;
             this.rbDrinks.Text = "Drinks";
             this.rbDrinks.UseVisualStyleBackColor = true;
-            // 
-            // lblOrderNumResult
-            // 
-            this.lblOrderNumResult.AutoSize = true;
-            this.lblOrderNumResult.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblOrderNumResult.Location = new System.Drawing.Point(186, 109);
-            this.lblOrderNumResult.Name = "lblOrderNumResult";
-            this.lblOrderNumResult.Size = new System.Drawing.Size(91, 19);
-            this.lblOrderNumResult.TabIndex = 18;
-            this.lblOrderNumResult.Text = "Order # here";
+            this.rbDrinks.CheckedChanged += new System.EventHandler(this.rbDrinks_CheckedChanged);
             // 
             // btnBack
             // 
@@ -171,36 +170,39 @@
             this.btnCheckout.BackColor = System.Drawing.Color.SeaGreen;
             this.btnCheckout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCheckout.Font = new System.Drawing.Font("Book Antiqua", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCheckout.Location = new System.Drawing.Point(491, 593);
+            this.btnCheckout.Location = new System.Drawing.Point(478, 591);
             this.btnCheckout.Name = "btnCheckout";
             this.btnCheckout.Size = new System.Drawing.Size(158, 31);
             this.btnCheckout.TabIndex = 22;
             this.btnCheckout.Text = "CHECKOUT";
             this.btnCheckout.UseVisualStyleBackColor = false;
+            this.btnCheckout.Click += new System.EventHandler(this.btnCheckout_Click);
             // 
             // btnRemoveItem
             // 
             this.btnRemoveItem.BackColor = System.Drawing.Color.Crimson;
             this.btnRemoveItem.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRemoveItem.Font = new System.Drawing.Font("Book Antiqua", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRemoveItem.Location = new System.Drawing.Point(125, 593);
+            this.btnRemoveItem.Location = new System.Drawing.Point(150, 591);
             this.btnRemoveItem.Name = "btnRemoveItem";
             this.btnRemoveItem.Size = new System.Drawing.Size(158, 31);
             this.btnRemoveItem.TabIndex = 23;
             this.btnRemoveItem.Text = "REMOVE ITEM";
             this.btnRemoveItem.UseVisualStyleBackColor = false;
+            this.btnRemoveItem.Click += new System.EventHandler(this.btnRemoveItem_Click);
             // 
             // btnClearOrder
             // 
             this.btnClearOrder.BackColor = System.Drawing.Color.OrangeRed;
             this.btnClearOrder.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnClearOrder.Font = new System.Drawing.Font("Book Antiqua", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnClearOrder.Location = new System.Drawing.Point(308, 593);
+            this.btnClearOrder.Location = new System.Drawing.Point(314, 591);
             this.btnClearOrder.Name = "btnClearOrder";
             this.btnClearOrder.Size = new System.Drawing.Size(158, 31);
             this.btnClearOrder.TabIndex = 24;
             this.btnClearOrder.Text = "CLEAR ORDER";
             this.btnClearOrder.UseVisualStyleBackColor = false;
+            this.btnClearOrder.Click += new System.EventHandler(this.btnClearOrder_Click);
             // 
             // lblMenuItems
             // 
@@ -226,16 +228,40 @@
             // 
             this.dgvMenuItems.BackgroundColor = System.Drawing.Color.DarkSeaGreen;
             this.dgvMenuItems.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvMenuItems.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.colID,
+            this.colName,
+            this.colPrice});
             this.dgvMenuItems.Location = new System.Drawing.Point(62, 213);
             this.dgvMenuItems.Name = "dgvMenuItems";
             this.dgvMenuItems.RowHeadersWidth = 62;
             this.dgvMenuItems.Size = new System.Drawing.Size(319, 305);
             this.dgvMenuItems.TabIndex = 27;
             // 
+            // colID
+            // 
+            this.colID.HeaderText = "Product ID";
+            this.colID.Name = "colID";
+            // 
+            // colName
+            // 
+            this.colName.HeaderText = "Product Name";
+            this.colName.Name = "colName";
+            // 
+            // colPrice
+            // 
+            this.colPrice.HeaderText = "Price";
+            this.colPrice.Name = "colPrice";
+            // 
             // dgvCurrentOrder
             // 
             this.dgvCurrentOrder.BackgroundColor = System.Drawing.Color.DarkSeaGreen;
             this.dgvCurrentOrder.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvCurrentOrder.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dataGridViewTextBoxColumn1,
+            this.dataGridViewTextBoxColumn2,
+            this.colQuantity,
+            this.colTotal});
             this.dgvCurrentOrder.Location = new System.Drawing.Point(413, 213);
             this.dgvCurrentOrder.Name = "dgvCurrentOrder";
             this.dgvCurrentOrder.RowHeadersWidth = 62;
@@ -247,50 +273,43 @@
             this.btnAddToOrder.BackColor = System.Drawing.Color.MediumTurquoise;
             this.btnAddToOrder.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAddToOrder.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAddToOrder.Location = new System.Drawing.Point(62, 535);
+            this.btnAddToOrder.Location = new System.Drawing.Point(273, 535);
             this.btnAddToOrder.Name = "btnAddToOrder";
             this.btnAddToOrder.Size = new System.Drawing.Size(108, 27);
             this.btnAddToOrder.TabIndex = 29;
             this.btnAddToOrder.Text = "Add to Order";
             this.btnAddToOrder.UseVisualStyleBackColor = false;
+            this.btnAddToOrder.Click += new System.EventHandler(this.btnAddToOrder_Click);
             // 
             // lblQuantity
             // 
             this.lblQuantity.AutoSize = true;
             this.lblQuantity.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblQuantity.Location = new System.Drawing.Point(206, 543);
+            this.lblQuantity.Location = new System.Drawing.Point(58, 543);
             this.lblQuantity.Name = "lblQuantity";
             this.lblQuantity.Size = new System.Drawing.Size(77, 19);
             this.lblQuantity.TabIndex = 30;
             this.lblQuantity.Text = "Quantity: ";
             // 
-            // nudQuantity
-            // 
-            this.nudQuantity.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.nudQuantity.Location = new System.Drawing.Point(289, 539);
-            this.nudQuantity.Name = "nudQuantity";
-            this.nudQuantity.Size = new System.Drawing.Size(120, 23);
-            this.nudQuantity.TabIndex = 31;
-            // 
             // lblSubtotal
             // 
             this.lblSubtotal.AutoSize = true;
             this.lblSubtotal.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblSubtotal.Location = new System.Drawing.Point(445, 543);
+            this.lblSubtotal.Location = new System.Drawing.Point(486, 543);
             this.lblSubtotal.Name = "lblSubtotal";
-            this.lblSubtotal.Size = new System.Drawing.Size(73, 19);
+            this.lblSubtotal.Size = new System.Drawing.Size(106, 19);
             this.lblSubtotal.TabIndex = 32;
-            this.lblSubtotal.Text = "Subtotal: ";
+            this.lblSubtotal.Text = "Subtotal result";
             // 
             // lblSubtotalResult
             // 
             this.lblSubtotalResult.AutoSize = true;
             this.lblSubtotalResult.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblSubtotalResult.Location = new System.Drawing.Point(516, 543);
+            this.lblSubtotalResult.Location = new System.Drawing.Point(410, 543);
             this.lblSubtotalResult.Name = "lblSubtotalResult";
-            this.lblSubtotalResult.Size = new System.Drawing.Size(115, 19);
+            this.lblSubtotalResult.Size = new System.Drawing.Size(69, 19);
             this.lblSubtotalResult.TabIndex = 33;
-            this.lblSubtotalResult.Text = "Subtotal Result:";
+            this.lblSubtotalResult.Text = "Subtotal:";
             // 
             // picboxSalesOrderForm
             // 
@@ -302,15 +321,50 @@
             this.picboxSalesOrderForm.TabIndex = 10;
             this.picboxSalesOrderForm.TabStop = false;
             // 
+            // txtQuantity
+            // 
+            this.txtQuantity.Location = new System.Drawing.Point(141, 543);
+            this.txtQuantity.Name = "txtQuantity";
+            this.txtQuantity.Size = new System.Drawing.Size(100, 20);
+            this.txtQuantity.TabIndex = 34;
+            // 
+            // dataGridViewTextBoxColumn1
+            // 
+            this.dataGridViewTextBoxColumn1.HeaderText = "Product Name";
+            this.dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
+            // 
+            // dataGridViewTextBoxColumn2
+            // 
+            this.dataGridViewTextBoxColumn2.HeaderText = "Price";
+            this.dataGridViewTextBoxColumn2.Name = "dataGridViewTextBoxColumn2";
+            // 
+            // colQuantity
+            // 
+            this.colQuantity.HeaderText = "Quantity";
+            this.colQuantity.Name = "colQuantity";
+            // 
+            // colTotal
+            // 
+            this.colTotal.HeaderText = "Total";
+            this.colTotal.Name = "colTotal";
+            // 
+            // txtOrderNumber
+            // 
+            this.txtOrderNumber.Location = new System.Drawing.Point(192, 110);
+            this.txtOrderNumber.Name = "txtOrderNumber";
+            this.txtOrderNumber.Size = new System.Drawing.Size(189, 20);
+            this.txtOrderNumber.TabIndex = 35;
+            // 
             // Order_Entry_Form
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(237)))), ((int)(((byte)(221)))));
             this.ClientSize = new System.Drawing.Size(800, 699);
+            this.Controls.Add(this.txtOrderNumber);
+            this.Controls.Add(this.txtQuantity);
             this.Controls.Add(this.lblSubtotalResult);
             this.Controls.Add(this.lblSubtotal);
-            this.Controls.Add(this.nudQuantity);
             this.Controls.Add(this.lblQuantity);
             this.Controls.Add(this.btnAddToOrder);
             this.Controls.Add(this.dgvCurrentOrder);
@@ -321,7 +375,6 @@
             this.Controls.Add(this.btnRemoveItem);
             this.Controls.Add(this.btnCheckout);
             this.Controls.Add(this.btnBack);
-            this.Controls.Add(this.lblOrderNumResult);
             this.Controls.Add(this.rbDrinks);
             this.Controls.Add(this.rbRicePlatter);
             this.Controls.Add(this.rbWings);
@@ -334,9 +387,9 @@
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "Order_Entry_Form";
             this.Text = "Order_Entry_Form";
+            this.Load += new System.EventHandler(this.Order_Entry_Form_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvMenuItems)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvCurrentOrder)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudQuantity)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picboxSalesOrderForm)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -354,7 +407,6 @@
         private System.Windows.Forms.RadioButton rbWings;
         private System.Windows.Forms.RadioButton rbRicePlatter;
         private System.Windows.Forms.RadioButton rbDrinks;
-        private System.Windows.Forms.Label lblOrderNumResult;
         private System.Windows.Forms.Button btnBack;
         private System.Windows.Forms.Button btnCheckout;
         private System.Windows.Forms.Button btnRemoveItem;
@@ -365,8 +417,16 @@
         private System.Windows.Forms.DataGridView dgvCurrentOrder;
         private System.Windows.Forms.Button btnAddToOrder;
         private System.Windows.Forms.Label lblQuantity;
-        private System.Windows.Forms.NumericUpDown nudQuantity;
         private System.Windows.Forms.Label lblSubtotal;
         private System.Windows.Forms.Label lblSubtotalResult;
+        private System.Windows.Forms.DataGridViewButtonColumn colID;
+        private System.Windows.Forms.DataGridViewButtonColumn colName;
+        private System.Windows.Forms.DataGridViewButtonColumn colPrice;
+        private System.Windows.Forms.TextBox txtQuantity;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn1;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn2;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colQuantity;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colTotal;
+        private System.Windows.Forms.TextBox txtOrderNumber;
     }
 }

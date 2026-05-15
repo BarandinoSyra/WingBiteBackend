@@ -169,6 +169,7 @@
             this.btnBack.TabIndex = 46;
             this.btnBack.Text = "BACK";
             this.btnBack.UseVisualStyleBackColor = false;
+            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
             // 
             // btnSubmit
             // 
@@ -205,6 +206,7 @@
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "Add_Product";
             this.Text = "Add_Product";
+            this.Load += new System.EventHandler(this.Add_Product_Load);
             ((System.ComponentModel.ISupportInitialize)(this.picboxMenuProductManagement)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

@@ -16,5 +16,17 @@ namespace WingBite
         {
             InitializeComponent();
         }
+
+        private void Delete_Product_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            Menu_or_Product_Module menuModule = new Menu_or_Product_Module();
+            menuModule.Show();
+            this.Hide();
+        }
     }
 }

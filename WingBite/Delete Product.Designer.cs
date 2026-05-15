@@ -99,6 +99,7 @@
             this.btnBack.TabIndex = 48;
             this.btnBack.Text = "BACK";
             this.btnBack.UseVisualStyleBackColor = false;
+            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
             // 
             // txtProductID
             // 
@@ -160,6 +161,7 @@
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "Delete_Product";
             this.Text = "Delete_Product";
+            this.Load += new System.EventHandler(this.Delete_Product_Load);
             ((System.ComponentModel.ISupportInitialize)(this.picboxMenuProductManagement)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProducts)).EndInit();
             this.ResumeLayout(false);

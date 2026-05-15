@@ -81,7 +81,7 @@
             this.btnLowStockReport.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLowStockReport.Font = new System.Drawing.Font("Book Antiqua", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLowStockReport.ForeColor = System.Drawing.Color.Black;
-            this.btnLowStockReport.Location = new System.Drawing.Point(503, 457);
+            this.btnLowStockReport.Location = new System.Drawing.Point(463, 457);
             this.btnLowStockReport.Name = "btnLowStockReport";
             this.btnLowStockReport.Size = new System.Drawing.Size(157, 31);
             this.btnLowStockReport.TabIndex = 27;
@@ -226,7 +226,7 @@
             this.btnUpdateStock.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnUpdateStock.Font = new System.Drawing.Font("Book Antiqua", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnUpdateStock.ForeColor = System.Drawing.Color.Black;
-            this.btnUpdateStock.Location = new System.Drawing.Point(527, 410);
+            this.btnUpdateStock.Location = new System.Drawing.Point(487, 410);
             this.btnUpdateStock.Name = "btnUpdateStock";
             this.btnUpdateStock.Size = new System.Drawing.Size(132, 31);
             this.btnUpdateStock.TabIndex = 43;

@@ -10,9 +10,12 @@ using System.Windows.Forms;
 
 namespace WingBite
 {
-    public partial class Payment_Form : Form
+    public partial class PaymentForm : Form
     {
-        public Payment_Form()
+        decimal totalAmount;
+        string orderNumber;
+
+        public PaymentForm()
         {
             InitializeComponent();
         }
@@ -22,6 +25,23 @@ namespace WingBite
             Sales_Module sales = new Sales_Module();
             sales.Show();
             this.Hide();
+        }
+
+        private void PaymentForm_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        public PaymentForm(string orderNo, decimal total)
+        {
+            InitializeComponent();
+
+            orderNumber = orderNo;
+            totalAmount = total;
+
+            lblOrderNumResult.Text = orderNumber;
+
+            lblTotalAmountResult.Text = "₱ " + totalAmount.ToString("0.00");
         }
     }
 }

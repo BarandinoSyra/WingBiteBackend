@@ -26,7 +26,7 @@ namespace WingBite
 
         private void btnPayment_Click(object sender, EventArgs e)
         {
-            Payment_Form payment = new Payment_Form();
+            PaymentForm payment = new PaymentForm();
             payment.Show();
             this.Hide();
         }

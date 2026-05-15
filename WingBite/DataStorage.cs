@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace WingBite
+{
+    internal class DataStorage
+    {
+        public static List<Products> Product = new List<Products>();
+    }
+}

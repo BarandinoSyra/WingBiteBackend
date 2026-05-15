@@ -30,8 +30,7 @@
         {
             this.panelSalesTransaction = new System.Windows.Forms.Panel();
             this.btnOrderEntry = new System.Windows.Forms.Button();
-            this.btnPayment = new System.Windows.Forms.Button();
-            this.btnTransactionHistory = new System.Windows.Forms.Button();
+            this.btnTransactionRecord = new System.Windows.Forms.Button();
             this.lblSalesTransaction = new System.Windows.Forms.Label();
             this.picboxSalesTransaction = new System.Windows.Forms.PictureBox();
             this.btnBack = new System.Windows.Forms.Button();
@@ -43,11 +42,10 @@
             // 
             this.panelSalesTransaction.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(48)))), ((int)(((byte)(79)))));
             this.panelSalesTransaction.Controls.Add(this.btnOrderEntry);
-            this.panelSalesTransaction.Controls.Add(this.btnPayment);
-            this.panelSalesTransaction.Controls.Add(this.btnTransactionHistory);
+            this.panelSalesTransaction.Controls.Add(this.btnTransactionRecord);
             this.panelSalesTransaction.Location = new System.Drawing.Point(264, 153);
             this.panelSalesTransaction.Name = "panelSalesTransaction";
-            this.panelSalesTransaction.Size = new System.Drawing.Size(234, 149);
+            this.panelSalesTransaction.Size = new System.Drawing.Size(234, 110);
             this.panelSalesTransaction.TabIndex = 11;
             // 
             // btnOrderEntry
@@ -63,31 +61,18 @@
             this.btnOrderEntry.UseVisualStyleBackColor = false;
             this.btnOrderEntry.Click += new System.EventHandler(this.btnOrderEntry_Click);
             // 
-            // btnPayment
+            // btnTransactionRecord
             // 
-            this.btnPayment.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(237)))), ((int)(((byte)(221)))));
-            this.btnPayment.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnPayment.Font = new System.Drawing.Font("Book Antiqua", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnPayment.Location = new System.Drawing.Point(18, 57);
-            this.btnPayment.Name = "btnPayment";
-            this.btnPayment.Size = new System.Drawing.Size(200, 33);
-            this.btnPayment.TabIndex = 5;
-            this.btnPayment.Text = "PAYMENT FORM";
-            this.btnPayment.UseVisualStyleBackColor = false;
-            this.btnPayment.Click += new System.EventHandler(this.btnPayment_Click);
-            // 
-            // btnTransactionHistory
-            // 
-            this.btnTransactionHistory.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(237)))), ((int)(((byte)(221)))));
-            this.btnTransactionHistory.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnTransactionHistory.Font = new System.Drawing.Font("Book Antiqua", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnTransactionHistory.Location = new System.Drawing.Point(18, 96);
-            this.btnTransactionHistory.Name = "btnTransactionHistory";
-            this.btnTransactionHistory.Size = new System.Drawing.Size(200, 33);
-            this.btnTransactionHistory.TabIndex = 4;
-            this.btnTransactionHistory.Text = "TRANSACTION HISTORY";
-            this.btnTransactionHistory.UseVisualStyleBackColor = false;
-            this.btnTransactionHistory.Click += new System.EventHandler(this.btnTransactionHistory_Click);
+            this.btnTransactionRecord.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(237)))), ((int)(((byte)(221)))));
+            this.btnTransactionRecord.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTransactionRecord.Font = new System.Drawing.Font("Book Antiqua", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnTransactionRecord.Location = new System.Drawing.Point(18, 57);
+            this.btnTransactionRecord.Name = "btnTransactionRecord";
+            this.btnTransactionRecord.Size = new System.Drawing.Size(200, 33);
+            this.btnTransactionRecord.TabIndex = 4;
+            this.btnTransactionRecord.Text = "TRANSACTION RECORD";
+            this.btnTransactionRecord.UseVisualStyleBackColor = false;
+            this.btnTransactionRecord.Click += new System.EventHandler(this.btnTransactionHistory_Click);
             // 
             // lblSalesTransaction
             // 
@@ -147,8 +132,7 @@
         #endregion
         private System.Windows.Forms.Panel panelSalesTransaction;
         private System.Windows.Forms.Button btnOrderEntry;
-        private System.Windows.Forms.Button btnPayment;
-        private System.Windows.Forms.Button btnTransactionHistory;
+        private System.Windows.Forms.Button btnTransactionRecord;
         private System.Windows.Forms.PictureBox picboxSalesTransaction;
         private System.Windows.Forms.Label lblSalesTransaction;
         private System.Windows.Forms.Button btnBack;

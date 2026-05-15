@@ -1,6 +1,6 @@
 ﻿namespace WingBite
 {
-    partial class Payment_Form
+    partial class PaymentForm
     {
         /// <summary>
         /// Required designer variable.
@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             this.lblSalesPaymentForm = new System.Windows.Forms.Label();
-            this.lblOrderNumResult = new System.Windows.Forms.Label();
             this.lblOrderNum = new System.Windows.Forms.Label();
             this.lblTotalAmount = new System.Windows.Forms.Label();
             this.lblTotalAmountResult = new System.Windows.Forms.Label();
@@ -45,6 +44,9 @@
             this.lblFinalTotalResult = new System.Windows.Forms.Label();
             this.lblFinalTotal = new System.Windows.Forms.Label();
             this.picboxSalesPaymentForm = new System.Windows.Forms.PictureBox();
+            this.lblOrderNumResult = new System.Windows.Forms.Label();
+            this.rbDiscount = new System.Windows.Forms.RadioButton();
+            this.label1 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.picboxSalesPaymentForm)).BeginInit();
             this.SuspendLayout();
             // 
@@ -58,16 +60,6 @@
             this.lblSalesPaymentForm.Size = new System.Drawing.Size(206, 31);
             this.lblSalesPaymentForm.TabIndex = 11;
             this.lblSalesPaymentForm.Text = "PAYMENT FORM";
-            // 
-            // lblOrderNumResult
-            // 
-            this.lblOrderNumResult.AutoSize = true;
-            this.lblOrderNumResult.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblOrderNumResult.Location = new System.Drawing.Point(194, 132);
-            this.lblOrderNumResult.Name = "lblOrderNumResult";
-            this.lblOrderNumResult.Size = new System.Drawing.Size(91, 19);
-            this.lblOrderNumResult.TabIndex = 20;
-            this.lblOrderNumResult.Text = "Order # here";
             // 
             // lblOrderNum
             // 
@@ -83,7 +75,7 @@
             // 
             this.lblTotalAmount.AutoSize = true;
             this.lblTotalAmount.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotalAmount.Location = new System.Drawing.Point(366, 132);
+            this.lblTotalAmount.Location = new System.Drawing.Point(372, 132);
             this.lblTotalAmount.Name = "lblTotalAmount";
             this.lblTotalAmount.Size = new System.Drawing.Size(109, 19);
             this.lblTotalAmount.TabIndex = 21;
@@ -141,7 +133,7 @@
             // 
             this.lblChange.AutoSize = true;
             this.lblChange.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblChange.Location = new System.Drawing.Point(127, 266);
+            this.lblChange.Location = new System.Drawing.Point(127, 261);
             this.lblChange.Name = "lblChange";
             this.lblChange.Size = new System.Drawing.Size(67, 19);
             this.lblChange.TabIndex = 26;
@@ -151,7 +143,7 @@
             // 
             this.lblAmountTendered.AutoSize = true;
             this.lblAmountTendered.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAmountTendered.Location = new System.Drawing.Point(127, 230);
+            this.lblAmountTendered.Location = new System.Drawing.Point(127, 232);
             this.lblAmountTendered.Name = "lblAmountTendered";
             this.lblAmountTendered.Size = new System.Drawing.Size(137, 19);
             this.lblAmountTendered.TabIndex = 27;
@@ -161,7 +153,7 @@
             // 
             this.lblPaymentMethod.AutoSize = true;
             this.lblPaymentMethod.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPaymentMethod.Location = new System.Drawing.Point(127, 193);
+            this.lblPaymentMethod.Location = new System.Drawing.Point(131, 203);
             this.lblPaymentMethod.Name = "lblPaymentMethod";
             this.lblPaymentMethod.Size = new System.Drawing.Size(130, 19);
             this.lblPaymentMethod.TabIndex = 28;
@@ -170,14 +162,14 @@
             // cmbPaymentMethod
             // 
             this.cmbPaymentMethod.FormattingEnabled = true;
-            this.cmbPaymentMethod.Location = new System.Drawing.Point(267, 191);
+            this.cmbPaymentMethod.Location = new System.Drawing.Point(267, 201);
             this.cmbPaymentMethod.Name = "cmbPaymentMethod";
             this.cmbPaymentMethod.Size = new System.Drawing.Size(181, 21);
             this.cmbPaymentMethod.TabIndex = 29;
             // 
             // txtAmountTendered
             // 
-            this.txtAmountTendered.Location = new System.Drawing.Point(267, 229);
+            this.txtAmountTendered.Location = new System.Drawing.Point(267, 231);
             this.txtAmountTendered.Name = "txtAmountTendered";
             this.txtAmountTendered.Size = new System.Drawing.Size(181, 20);
             this.txtAmountTendered.TabIndex = 30;
@@ -186,7 +178,7 @@
             // 
             this.lblChangeResult.AutoSize = true;
             this.lblChangeResult.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblChangeResult.Location = new System.Drawing.Point(263, 266);
+            this.lblChangeResult.Location = new System.Drawing.Point(263, 261);
             this.lblChangeResult.Name = "lblChangeResult";
             this.lblChangeResult.Size = new System.Drawing.Size(105, 19);
             this.lblChangeResult.TabIndex = 31;
@@ -196,7 +188,7 @@
             // 
             this.lblFinalTotalResult.AutoSize = true;
             this.lblFinalTotalResult.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFinalTotalResult.Location = new System.Drawing.Point(263, 328);
+            this.lblFinalTotalResult.Location = new System.Drawing.Point(263, 327);
             this.lblFinalTotalResult.Name = "lblFinalTotalResult";
             this.lblFinalTotalResult.Size = new System.Drawing.Size(127, 19);
             this.lblFinalTotalResult.TabIndex = 32;
@@ -206,7 +198,7 @@
             // 
             this.lblFinalTotal.AutoSize = true;
             this.lblFinalTotal.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFinalTotal.Location = new System.Drawing.Point(127, 328);
+            this.lblFinalTotal.Location = new System.Drawing.Point(127, 327);
             this.lblFinalTotal.Name = "lblFinalTotal";
             this.lblFinalTotal.Size = new System.Drawing.Size(89, 19);
             this.lblFinalTotal.TabIndex = 33;
@@ -222,12 +214,47 @@
             this.picboxSalesPaymentForm.TabIndex = 12;
             this.picboxSalesPaymentForm.TabStop = false;
             // 
-            // Payment_Form
+            // lblOrderNumResult
+            // 
+            this.lblOrderNumResult.AutoSize = true;
+            this.lblOrderNumResult.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblOrderNumResult.Location = new System.Drawing.Point(200, 132);
+            this.lblOrderNumResult.Name = "lblOrderNumResult";
+            this.lblOrderNumResult.Size = new System.Drawing.Size(132, 19);
+            this.lblOrderNumResult.TabIndex = 34;
+            this.lblOrderNumResult.Text = "Order # result here";
+            // 
+            // rbDiscount
+            // 
+            this.rbDiscount.AutoSize = true;
+            this.rbDiscount.Font = new System.Drawing.Font("Book Antiqua", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rbDiscount.Location = new System.Drawing.Point(213, 172);
+            this.rbDiscount.Name = "rbDiscount";
+            this.rbDiscount.Size = new System.Drawing.Size(95, 21);
+            this.rbDiscount.TabIndex = 36;
+            this.rbDiscount.TabStop = true;
+            this.rbDiscount.Text = "PWD/Senior";
+            this.rbDiscount.UseVisualStyleBackColor = true;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Book Antiqua", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(131, 174);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(73, 19);
+            this.label1.TabIndex = 37;
+            this.label1.Text = "Discount:";
+            // 
+            // PaymentForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(237)))), ((int)(((byte)(221)))));
             this.ClientSize = new System.Drawing.Size(800, 550);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.rbDiscount);
+            this.Controls.Add(this.lblOrderNumResult);
             this.Controls.Add(this.lblFinalTotal);
             this.Controls.Add(this.lblFinalTotalResult);
             this.Controls.Add(this.lblChangeResult);
@@ -241,13 +268,13 @@
             this.Controls.Add(this.btnBack);
             this.Controls.Add(this.lblTotalAmountResult);
             this.Controls.Add(this.lblTotalAmount);
-            this.Controls.Add(this.lblOrderNumResult);
             this.Controls.Add(this.lblOrderNum);
             this.Controls.Add(this.picboxSalesPaymentForm);
             this.Controls.Add(this.lblSalesPaymentForm);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Name = "Payment_Form";
+            this.Name = "PaymentForm";
             this.Text = "Payment_Form";
+            this.Load += new System.EventHandler(this.PaymentForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.picboxSalesPaymentForm)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -258,7 +285,6 @@
 
         private System.Windows.Forms.PictureBox picboxSalesPaymentForm;
         private System.Windows.Forms.Label lblSalesPaymentForm;
-        private System.Windows.Forms.Label lblOrderNumResult;
         private System.Windows.Forms.Label lblOrderNum;
         private System.Windows.Forms.Label lblTotalAmount;
         private System.Windows.Forms.Label lblTotalAmountResult;
@@ -273,5 +299,8 @@
         private System.Windows.Forms.Label lblChangeResult;
         private System.Windows.Forms.Label lblFinalTotalResult;
         private System.Windows.Forms.Label lblFinalTotal;
+        private System.Windows.Forms.Label lblOrderNumResult;
+        private System.Windows.Forms.RadioButton rbDiscount;
+        private System.Windows.Forms.Label label1;
     }
 }

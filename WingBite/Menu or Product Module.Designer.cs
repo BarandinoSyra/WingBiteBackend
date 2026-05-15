@@ -39,6 +39,7 @@
             this.lblProductList = new System.Windows.Forms.Label();
             this.dgvProducts = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
+            this.btnUpdateProduct = new System.Windows.Forms.Button();
             this.picboxMenuProductManagement = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProducts)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picboxMenuProductManagement)).BeginInit();
@@ -74,24 +75,26 @@
             this.btnAddProduct.BackColor = System.Drawing.Color.Green;
             this.btnAddProduct.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAddProduct.Font = new System.Drawing.Font("Book Antiqua", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAddProduct.Location = new System.Drawing.Point(244, 437);
+            this.btnAddProduct.Location = new System.Drawing.Point(180, 437);
             this.btnAddProduct.Name = "btnAddProduct";
             this.btnAddProduct.Size = new System.Drawing.Size(144, 35);
             this.btnAddProduct.TabIndex = 25;
             this.btnAddProduct.Text = "ADD PRODUCT";
             this.btnAddProduct.UseVisualStyleBackColor = false;
+            this.btnAddProduct.Click += new System.EventHandler(this.btnAddProduct_Click);
             // 
             // btnDeleteProduct
             // 
             this.btnDeleteProduct.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.btnDeleteProduct.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDeleteProduct.Font = new System.Drawing.Font("Book Antiqua", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDeleteProduct.Location = new System.Drawing.Point(402, 437);
+            this.btnDeleteProduct.Location = new System.Drawing.Point(480, 437);
             this.btnDeleteProduct.Name = "btnDeleteProduct";
             this.btnDeleteProduct.Size = new System.Drawing.Size(144, 35);
             this.btnDeleteProduct.TabIndex = 27;
             this.btnDeleteProduct.Text = "DELETE PRODUCT";
             this.btnDeleteProduct.UseVisualStyleBackColor = false;
+            this.btnDeleteProduct.Click += new System.EventHandler(this.btnDeleteProduct_Click);
             // 
             // lblSearchProduct
             // 
@@ -162,6 +165,19 @@
             this.label1.TabIndex = 35;
             this.label1.Text = "UPDATE PRODUCTS:";
             // 
+            // btnUpdateProduct
+            // 
+            this.btnUpdateProduct.BackColor = System.Drawing.Color.Teal;
+            this.btnUpdateProduct.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUpdateProduct.Font = new System.Drawing.Font("Book Antiqua", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnUpdateProduct.Location = new System.Drawing.Point(330, 437);
+            this.btnUpdateProduct.Name = "btnUpdateProduct";
+            this.btnUpdateProduct.Size = new System.Drawing.Size(144, 35);
+            this.btnUpdateProduct.TabIndex = 36;
+            this.btnUpdateProduct.Text = "UPDATE PRODUCT";
+            this.btnUpdateProduct.UseVisualStyleBackColor = false;
+            this.btnUpdateProduct.Click += new System.EventHandler(this.btnUpdateProduct_Click);
+            // 
             // picboxMenuProductManagement
             // 
             this.picboxMenuProductManagement.Image = global::WingBite.Properties.Resources.products_removebg_preview;
@@ -178,6 +194,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(237)))), ((int)(((byte)(221)))));
             this.ClientSize = new System.Drawing.Size(800, 550);
+            this.Controls.Add(this.btnUpdateProduct);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.dgvProducts);
             this.Controls.Add(this.lblProductList);
@@ -214,5 +231,6 @@
         private System.Windows.Forms.Label lblProductList;
         private System.Windows.Forms.DataGridView dgvProducts;
         private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Button btnUpdateProduct;
     }
 }
